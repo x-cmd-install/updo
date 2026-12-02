@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9421498,
       "digest": "sha256:0d8d5cd5f49a5cdb32243f860a789487c8de813a4bd077e528473c15de51892b",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-29T10:06:34Z",
       "updated_at": "2026-11-29T10:06:35Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.6.1/updo_0.6.1_linux_amd64.apk"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 19057122,
       "digest": "sha256:7267e4534f75e44ad1b8648f2d313bace972f3f54daf7ad56eb83dd633565567",
-      "download_count": 25,
+      "download_count": 30,
       "created_at": "2026-11-29T10:06:34Z",
       "updated_at": "2026-11-29T10:06:35Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Darwin_arm64"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 20246688,
       "digest": "sha256:4fe81bf91794d8fd964f5802b50c366b25571ba6aa3934221fff7647b30c6a1d",
-      "download_count": 26,
+      "download_count": 29,
       "created_at": "2026-11-29T10:06:32Z",
       "updated_at": "2026-11-29T10:06:33Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Linux_x86_64"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 20487168,
       "digest": "sha256:e0c1fa11efccb1583815d50af77b5d846da03e1115622ae8365c60a9eff440b1",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-11-29T10:06:32Z",
       "updated_at": "2026-11-29T10:06:33Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Windows_x86_64.exe"
