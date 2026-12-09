@@ -48,12 +48,12 @@ Total: **12,704** lines of code across **90** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 6 | 15 | 0 | 1 | 0 | 30 |
-| last60d | 2026-10-07 | 6 | 15 | 0 | 3 | 0 | 30 |
-| 90d | 2026-09-07 | 6 | 15 | 0 | 3 | 0 | 30 |
-| last180d | 2026-06-09 | 6 | 15 | 0 | 4 | 0 | 30 |
-| 360d | 2025-12-11 | 9 | 23 | 0 | 4 | 0 | 49 |
-| last720d | 2024-12-16 | 40 | 27 | 0 | 18 | 1 | 175 |
+| 30d | 2026-11-09 | 6 | 15 | 0 | 1 | 0 | 30 |
+| last60d | 2026-10-10 | 6 | 15 | 0 | 3 | 0 | 30 |
+| 90d | 2026-09-10 | 6 | 15 | 0 | 3 | 0 | 30 |
+| last180d | 2026-06-12 | 6 | 15 | 0 | 4 | 0 | 30 |
+| 360d | 2025-12-14 | 9 | 23 | 0 | 4 | 0 | 49 |
+| last720d | 2024-12-19 | 40 | 27 | 0 | 18 | 1 | 175 |
 
 ## Release assets
 
@@ -75,6 +75,14 @@ Total: **12,704** lines of code across **90** files in the top 5 languages.
 | [updo_Windows_arm64.exe](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Windows_arm64.exe) | 18.0 MiB | `native/win/arm64` |
 | [updo_Windows_x86_64.exe](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Windows_x86_64.exe) | 19.5 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/updo). **3** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Void | `0.4.8` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for updo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `updo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +92,4 @@ Install metadata for updo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:35:01Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:17:09Z._
