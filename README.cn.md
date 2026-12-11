@@ -34,25 +34,46 @@ x install updo
 
 - **最新版本**: `v0.6.1` (2026-11-29)
 - **最近提交**: 2026-11-30
+- **Release 含资产**: 15 个
 
 ## 流行度
 
-- **Star**: 1,152 · **Fork**: 67 · **开放 issue**: 31 · **贡献者**: 8
+- **Star**: 1,153 · **Fork**: 68 · **开放 issue**: 31 · **贡献者**: 8
 
 ## 累计统计
 
-- **发布数**: 50 · **已合并 PR**: 30 · **开放 PR**: 0 · **已关闭 issue**: 30 · **开放 issue**: 1 · **提交数**: 208
+- **发布数**: 50 · **已合并 PR**: 30 · **开放 PR**: 1 · **已关闭 issue**: 30 · **开放 issue**: 1 · **提交数**: 208
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 6 | 15 | 0 | 1 | 0 | 30 |
-| last60d | 2026-10-11 | 6 | 15 | 0 | 3 | 0 | 30 |
-| 90d | 2026-09-11 | 6 | 15 | 0 | 3 | 0 | 30 |
-| last180d | 2026-06-13 | 6 | 15 | 0 | 4 | 0 | 30 |
-| 360d | 2025-12-15 | 9 | 23 | 0 | 4 | 0 | 49 |
-| last720d | 2024-12-20 | 40 | 27 | 0 | 18 | 1 | 0 |
+| 30d | 2026-11-11 | 6 | 15 | 1 | 1 | 0 | 30 |
+| last60d | 2026-10-12 | 6 | 15 | 1 | 3 | 0 | 30 |
+| 90d | 2026-09-12 | 6 | 15 | 1 | 3 | 0 | 30 |
+| last180d | 2026-06-14 | 6 | 15 | 1 | 4 | 0 | 30 |
+| 360d | 2025-12-16 | 9 | 23 | 1 | 4 | 0 | 49 |
+| last720d | 2024-12-21 | 40 | 27 | 1 | 18 | 1 | 175 |
+
+## Release 资产
+
+| 资产 | 大小 | 目标平台 |
+|------|-----:|----------|
+| [checksums.txt](https://github.com/Owloops/updo/releases/download/v0.6.1/checksums.txt) | 1.2 KiB | `other` |
+| [updo_0.6.1_linux_amd64.apk](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_0.6.1_linux_amd64.apk) | 9.0 MiB | `native/linux/x64` |
+| [updo_0.6.1_linux_amd64.deb](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_0.6.1_linux_amd64.deb) | 8.7 MiB | `native/linux/x64` |
+| [updo_0.6.1_linux_amd64.pkg.tar.zst](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_0.6.1_linux_amd64.pkg.tar.zst) | 8.6 MiB | `native/linux/x64` |
+| [updo_0.6.1_linux_amd64.rpm](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_0.6.1_linux_amd64.rpm) | 8.9 MiB | `native/linux/x64` |
+| [updo_0.6.1_linux_arm64.apk](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_0.6.1_linux_arm64.apk) | 8.3 MiB | `native/linux/arm64` |
+| [updo_0.6.1_linux_arm64.deb](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_0.6.1_linux_arm64.deb) | 8.1 MiB | `native/linux/arm64` |
+| [updo_0.6.1_linux_arm64.pkg.tar.zst](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_0.6.1_linux_arm64.pkg.tar.zst) | 7.9 MiB | `native/linux/arm64` |
+| [updo_0.6.1_linux_arm64.rpm](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_0.6.1_linux_arm64.rpm) | 8.3 MiB | `native/linux/arm64` |
+| [updo_Darwin_arm64](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Darwin_arm64) | 18.2 MiB | `native/darwin/arm64` |
+| [updo_Darwin_x86_64](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Darwin_x86_64) | 19.4 MiB | `native/darwin/x64` |
+| [updo_Linux_arm64](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Linux_arm64) | 18.1 MiB | `native/linux/arm64` |
+| [updo_Linux_x86_64](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Linux_x86_64) | 19.3 MiB | `native/linux/x64` |
+| [updo_Windows_arm64.exe](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Windows_arm64.exe) | 18.0 MiB | `native/win/arm64` |
+| [updo_Windows_x86_64.exe](https://github.com/Owloops/updo/releases/download/v0.6.1/updo_Windows_x86_64.exe) | 19.5 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -63,4 +84,4 @@ updo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T15:49:04Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T15:23:43Z._
