@@ -48,12 +48,12 @@ Total: **12,711** lines of code across **90** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 4 | 0 | 0 | 0 | 11 |
-| last60d | 2026-10-21 | 7 | 16 | 0 | 3 | 0 | 32 |
-| 90d | 2026-09-21 | 7 | 16 | 0 | 3 | 0 | 32 |
-| last180d | 2026-06-23 | 7 | 16 | 0 | 4 | 0 | 32 |
-| 360d | 2025-12-25 | 10 | 24 | 0 | 4 | 0 | 51 |
-| last720d | 2024-12-30 | 41 | 28 | 0 | 18 | 1 | 178 |
+| 30d | 2026-11-21 | 3 | 4 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-22 | 7 | 16 | 0 | 3 | 0 | 32 |
+| 90d | 2026-09-22 | 7 | 16 | 0 | 3 | 0 | 32 |
+| last180d | 2026-06-24 | 7 | 16 | 0 | 4 | 0 | 32 |
+| 360d | 2025-12-26 | 10 | 24 | 0 | 4 | 0 | 51 |
+| last720d | 2024-12-31 | 41 | 28 | 0 | 18 | 1 | 178 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for updo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:59:42Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:36:13Z._
