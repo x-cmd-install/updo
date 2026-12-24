@@ -38,7 +38,7 @@ Total: **12,711** lines of code across **90** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,151 · **Forks**: 65 · **Open issues**: 31 · **Contributors**: 9
+- **Stars**: 1,152 · **Forks**: 65 · **Open issues**: 31 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **12,711** lines of code across **90** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 4 | 0 | 0 | 0 | 11 |
-| last60d | 2026-10-24 | 7 | 16 | 0 | 2 | 0 | 32 |
-| 90d | 2026-09-24 | 7 | 16 | 0 | 3 | 0 | 32 |
-| last180d | 2026-06-26 | 7 | 16 | 0 | 4 | 0 | 32 |
-| 360d | 2025-12-28 | 10 | 24 | 0 | 4 | 0 | 51 |
-| last720d | 2025-01-02 | 41 | 28 | 0 | 18 | 1 | 178 |
+| 30d | 2026-11-24 | 3 | 4 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-25 | 7 | 16 | 0 | 2 | 0 | 32 |
+| 90d | 2026-09-25 | 7 | 16 | 0 | 3 | 0 | 32 |
+| last180d | 2026-06-27 | 7 | 16 | 0 | 4 | 0 | 32 |
+| 360d | 2025-12-29 | 10 | 24 | 0 | 4 | 0 | 51 |
+| last720d | 2025-01-03 | 41 | 28 | 0 | 18 | 1 | 178 |
 
 ## Release assets
 
@@ -75,6 +75,14 @@ Total: **12,711** lines of code across **90** files in the top 5 languages.
 | [updo_Windows_arm64.exe](https://github.com/Owloops/updo/releases/download/v0.6.2/updo_Windows_arm64.exe) | 18.0 MiB | `native/win/arm64` |
 | [updo_Windows_x86_64.exe](https://github.com/Owloops/updo/releases/download/v0.6.2/updo_Windows_x86_64.exe) | 19.5 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **6** distros on [repology.org](https://repology.org/project/updo). **5** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Void | `0.4.8` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for updo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `updo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +92,4 @@ Install metadata for updo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:09:17Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:07:39Z._
