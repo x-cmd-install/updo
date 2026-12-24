@@ -4,8 +4,8 @@
     - updo
     - updo-debuginfo
   visiblename: updo
-  version: 0.6.1
-  origversion: 0.6.1-alt1
+  version: 0.6.2
+  origversion: 0.6.2-alt1
   status: newest
   summary: Uptime monitoring CLI tool
   maintainers:
@@ -18,8 +18,8 @@
   srcname: updo
   binname: updo
   visiblename: updo
-  version: 0.6.1
-  origversion: 0.6.1-1
+  version: 0.6.2
+  origversion: 0.6.2-1
   status: newest
   summary: Uptime monitoring CLI tool with alerting and advanced settings
   maintainers:
@@ -30,8 +30,32 @@
   srcname: updo-bin
   binname: updo-bin
   visiblename: updo-bin
-  version: 0.6.1
-  origversion: 0.6.1-1
+  version: 0.6.2
+  origversion: 0.6.2-1
+  status: newest
+  summary: Uptime monitoring CLI tool with alerting and advanced settings
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: updo
+  binname: updo
+  visiblename: updo
+  version: 0.6.2
+  origversion: 0.6.2-1
+  status: newest
+  summary: Uptime monitoring CLI tool with alerting and advanced settings
+  maintainers:
+    - kemelzaidan@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: updo-bin
+  binname: updo-bin
+  visiblename: updo-bin
+  version: 0.6.2
+  origversion: 0.6.2-1
   status: newest
   summary: Uptime monitoring CLI tool with alerting and advanced settings
   maintainers:
