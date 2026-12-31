@@ -38,22 +38,22 @@ Total: **12,794** lines of code across **90** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,156 · **Forks**: 66 · **Open issues**: 31 · **Contributors**: 10
+- **Stars**: 1,157 · **Forks**: 66 · **Open issues**: 31 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 33 · **Open PRs**: 0 · **Closed issues**: 30 · **Open issues**: 1 · **Commits**: 216
+- **Releases**: 52 · **Merged PRs**: 33 · **Open PRs**: 1 · **Closed issues**: 30 · **Open issues**: 1 · **Commits**: 216
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 3 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-31 | 8 | 18 | 0 | 2 | 0 | 35 |
-| 90d | 2026-10-01 | 8 | 18 | 0 | 3 | 0 | 35 |
-| last180d | 2026-07-03 | 8 | 18 | 0 | 4 | 0 | 35 |
-| 360d | 2026-01-04 | 11 | 26 | 0 | 4 | 0 | 54 |
-| last720d | 2025-01-09 | 42 | 30 | 0 | 17 | 1 | 183 |
+| 30d | 2026-12-01 | 2 | 3 | 1 | 0 | 0 | 5 |
+| last60d | 2026-11-01 | 8 | 18 | 1 | 2 | 0 | 35 |
+| 90d | 2026-10-02 | 8 | 18 | 1 | 3 | 0 | 35 |
+| last180d | 2026-07-04 | 8 | 18 | 1 | 4 | 0 | 35 |
+| 360d | 2026-01-05 | 11 | 26 | 1 | 4 | 0 | 54 |
+| last720d | 2025-01-10 | 42 | 30 | 1 | 17 | 1 | 183 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for updo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:19:35Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:17:44Z._
