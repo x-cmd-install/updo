@@ -14,11 +14,11 @@ x install updo
 
 ## Code insight
 
-Total: **12,794** lines of code across **90** files in the top 5 languages.
+Total: **14,909** lines of code across **120** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,202 | 58 | 1,706 | 72 |
+| Go | 13,317 | 92 | 1,965 | 102 |
 | Json | 928 | 0 | 0 | 1 |
 | Svg | 178 | 1 | 0 | 13 |
 | Sh | 155 | 1 | 34 | 1 |
@@ -32,48 +32,48 @@ Total: **12,794** lines of code across **90** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.6.3` (2026-12-24)
-- **Last commit**: 2026-12-24
+- **Latest**: `v0.7.0` (2026-12-31)
+- **Last commit**: 2026-12-31
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 1,157 · **Forks**: 66 · **Open issues**: 31 · **Contributors**: 10
+- **Stars**: 1,157 · **Forks**: 67 · **Open issues**: 31 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 52 · **Merged PRs**: 33 · **Open PRs**: 1 · **Closed issues**: 30 · **Open issues**: 1 · **Commits**: 216
+- **Releases**: 53 · **Merged PRs**: 34 · **Open PRs**: 1 · **Closed issues**: 30 · **Open issues**: 1 · **Commits**: 224
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 3 | 1 | 0 | 0 | 5 |
-| last60d | 2026-11-01 | 8 | 18 | 1 | 2 | 0 | 35 |
-| 90d | 2026-10-02 | 8 | 18 | 1 | 3 | 0 | 35 |
-| last180d | 2026-07-04 | 8 | 18 | 1 | 4 | 0 | 35 |
-| 360d | 2026-01-05 | 11 | 26 | 1 | 4 | 0 | 54 |
-| last720d | 2025-01-10 | 42 | 30 | 1 | 17 | 1 | 183 |
+| 30d | 2026-12-02 | 3 | 4 | 1 | 0 | 0 | 12 |
+| last60d | 2026-11-02 | 9 | 19 | 1 | 1 | 0 | 42 |
+| 90d | 2026-10-03 | 9 | 19 | 1 | 3 | 0 | 42 |
+| last180d | 2026-07-05 | 9 | 19 | 1 | 4 | 0 | 42 |
+| 360d | 2026-01-06 | 12 | 27 | 1 | 4 | 0 | 61 |
+| last720d | 2025-01-11 | 43 | 31 | 1 | 17 | 1 | 191 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/Owloops/updo/releases/download/v0.6.3/checksums.txt) | 1.2 KiB | `other` |
-| [updo_0.6.3_linux_amd64.apk](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_0.6.3_linux_amd64.apk) | 9.0 MiB | `native/linux/x64` |
-| [updo_0.6.3_linux_amd64.deb](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_0.6.3_linux_amd64.deb) | 8.8 MiB | `native/linux/x64` |
-| [updo_0.6.3_linux_amd64.pkg.tar.zst](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_0.6.3_linux_amd64.pkg.tar.zst) | 8.7 MiB | `native/linux/x64` |
-| [updo_0.6.3_linux_amd64.rpm](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_0.6.3_linux_amd64.rpm) | 8.9 MiB | `native/linux/x64` |
-| [updo_0.6.3_linux_arm64.apk](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_0.6.3_linux_arm64.apk) | 8.3 MiB | `native/linux/arm64` |
-| [updo_0.6.3_linux_arm64.deb](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_0.6.3_linux_arm64.deb) | 8.1 MiB | `native/linux/arm64` |
-| [updo_0.6.3_linux_arm64.pkg.tar.zst](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_0.6.3_linux_arm64.pkg.tar.zst) | 8.0 MiB | `native/linux/arm64` |
-| [updo_0.6.3_linux_arm64.rpm](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_0.6.3_linux_arm64.rpm) | 8.3 MiB | `native/linux/arm64` |
-| [updo_Darwin_arm64](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_Darwin_arm64) | 18.2 MiB | `native/darwin/arm64` |
-| [updo_Darwin_x86_64](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_Darwin_x86_64) | 19.4 MiB | `native/darwin/x64` |
-| [updo_Linux_arm64](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_Linux_arm64) | 18.1 MiB | `native/linux/arm64` |
-| [updo_Linux_x86_64](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_Linux_x86_64) | 19.3 MiB | `native/linux/x64` |
-| [updo_Windows_arm64.exe](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_Windows_arm64.exe) | 18.0 MiB | `native/win/arm64` |
-| [updo_Windows_x86_64.exe](https://github.com/Owloops/updo/releases/download/v0.6.3/updo_Windows_x86_64.exe) | 19.6 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/Owloops/updo/releases/download/v0.7.0/checksums.txt) | 1.2 KiB | `other` |
+| [updo_0.7.0_linux_amd64.apk](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_amd64.apk) | 9.0 MiB | `native/linux/x64` |
+| [updo_0.7.0_linux_amd64.deb](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_amd64.deb) | 8.8 MiB | `native/linux/x64` |
+| [updo_0.7.0_linux_amd64.pkg.tar.zst](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_amd64.pkg.tar.zst) | 8.6 MiB | `native/linux/x64` |
+| [updo_0.7.0_linux_amd64.rpm](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_amd64.rpm) | 9.0 MiB | `native/linux/x64` |
+| [updo_0.7.0_linux_arm64.apk](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_arm64.apk) | 8.4 MiB | `native/linux/arm64` |
+| [updo_0.7.0_linux_arm64.deb](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_arm64.deb) | 8.1 MiB | `native/linux/arm64` |
+| [updo_0.7.0_linux_arm64.pkg.tar.zst](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_arm64.pkg.tar.zst) | 8.0 MiB | `native/linux/arm64` |
+| [updo_0.7.0_linux_arm64.rpm](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_arm64.rpm) | 8.3 MiB | `native/linux/arm64` |
+| [updo_Darwin_arm64](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Darwin_arm64) | 18.2 MiB | `native/darwin/arm64` |
+| [updo_Darwin_x86_64](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Darwin_x86_64) | 19.5 MiB | `native/darwin/x64` |
+| [updo_Linux_arm64](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Linux_arm64) | 18.1 MiB | `native/linux/arm64` |
+| [updo_Linux_x86_64](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Linux_x86_64) | 19.4 MiB | `native/linux/x64` |
+| [updo_Windows_arm64.exe](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Windows_arm64.exe) | 18.0 MiB | `native/win/arm64` |
+| [updo_Windows_x86_64.exe](https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Windows_x86_64.exe) | 19.6 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -84,4 +84,4 @@ Install metadata for updo lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:17:44Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:50:22Z._
