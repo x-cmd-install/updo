@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1275,
       "digest": "sha256:4ac69df91a71b60391946f3f98c7bcc18a23c555a0979d8883a85f1f39ef2b84",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-31T06:50:20Z",
       "updated_at": "2026-12-31T06:50:20Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 9450706,
       "digest": "sha256:cf2dd33d4b3eff369bee21ba3d36955a3845f55224002ce062fbb3aeaca08b71",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-31T06:50:12Z",
       "updated_at": "2026-12-31T06:50:13Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_amd64.apk"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9205836,
       "digest": "sha256:996e70fa743908a2edab40bd1857773c62c24ee029264098b7ffce8de4e81f2f",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-12-31T06:50:20Z",
       "updated_at": "2026-12-31T06:50:33Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_amd64.deb"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9038329,
       "digest": "sha256:066a44a5a09422dd0b3069256670e31a19017cbacdc9b08489c6b8ef5de2bbeb",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-31T06:50:17Z",
       "updated_at": "2026-12-31T06:50:18Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_amd64.pkg.tar.zst"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 9385502,
       "digest": "sha256:090ebb419d14a0262e098527f65add10bf18d8b0ea0813d85def2b929b9f587d",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-31T06:50:15Z",
       "updated_at": "2026-12-31T06:50:16Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_amd64.rpm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 8543440,
       "digest": "sha256:6bf7068cadfd41d5ae9862b87868333c925da5ded4ae1b61527b2f4ac5043215",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T06:50:18Z",
       "updated_at": "2026-12-31T06:50:20Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_arm64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 8344022,
       "digest": "sha256:a4c8631b4793fe439b6d59bb43ce883582d2c433b6099ea43b8943d1a1e865c3",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T06:50:18Z",
       "updated_at": "2026-12-31T06:50:19Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_arm64.pkg.tar.zst"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 8713367,
       "digest": "sha256:1d764e1af6a8b838c3ed7573abc86af11eadf651b2217e3f7ff32a67f3c163b5",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-31T06:50:14Z",
       "updated_at": "2026-12-31T06:50:15Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_0.7.0_linux_arm64.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 19124242,
       "digest": "sha256:a1c8101dc6fac4751c4176d8d50f9d624bf27e624ce70c1e7504b74a1696cf60",
-      "download_count": 13,
+      "download_count": 19,
       "created_at": "2026-12-31T06:50:09Z",
       "updated_at": "2026-12-31T06:50:11Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Darwin_arm64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 20414032,
       "digest": "sha256:21ab57f7cd670c5e21674c2ce325c8f7e8bb8870995d8d72338b02d18a664ac1",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-31T06:50:05Z",
       "updated_at": "2026-12-31T06:50:06Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Darwin_x86_64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 18940064,
       "digest": "sha256:42ed7f95100b05dba229c8d2ce568b92685c7ad49ae23f56bcfe353467399998",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-31T06:50:07Z",
       "updated_at": "2026-12-31T06:50:08Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Linux_arm64"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 20320416,
       "digest": "sha256:394e1cd3b8687c3112fcd7a83ef4d0f11c55a709661d958740fd0fd8ec14eeb6",
-      "download_count": 13,
+      "download_count": 17,
       "created_at": "2026-12-31T06:50:05Z",
       "updated_at": "2026-12-31T06:50:18Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Linux_x86_64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 18916864,
       "digest": "sha256:d8686b663a287847f5174e81b388d9e9979fa9bb59a62b023beee39b6fe7964c",
-      "download_count": 3,
+      "download_count": 5,
       "created_at": "2026-12-31T06:50:05Z",
       "updated_at": "2026-12-31T06:50:08Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Windows_arm64.exe"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 20561920,
       "digest": "sha256:b939f207e2e985cb6160c7bb43d73de99654adccac6f5857c1eefd477fcd4277",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-31T06:50:05Z",
       "updated_at": "2026-12-31T06:50:23Z",
       "browser_download_url": "https://github.com/Owloops/updo/releases/download/v0.7.0/updo_Windows_x86_64.exe"
@@ -580,5 +580,17 @@
   "tarball_url": "https://api.github.com/repos/Owloops/updo/tarball/v0.7.0",
   "zipball_url": "https://api.github.com/repos/Owloops/updo/zipball/v0.7.0",
   "body": "## Changelog\n* 15b2a65b565bcf1c956334a3f74283217ba5d59d: chore: update nix flake to v0.6.3 (@pgagnidze)\n* d71d3e36b31175f7f0e5bf2bd2269162c81d97f6: feat(cli): add branded help and output styling (@pgagnidze)\n* c539aa8d9d5dfbd0a44d4db17ae2a41149aa828c: refactor: centralize monitoring configuration and diagnostics (@pgagnidze)\n* 13b282edaf5ee3484301f2810a4716dcaeddb693: refactor(cli): scope commands and normalize exit handling (@pgagnidze)\n* 6d804eafb30e8455f8a7b46a7ffddc7598226d10: refactor(tui): unify semantic colors and markup (@pgagnidze)\n* da5f21765e641a52dfb85da8fdd4124e6e62e853: build(aws): rebuild lambda zip with runtime diagnostics (@pgagnidze)\n* 0d8e25111e499bbe28412ebbed1f62e12be3ef20: docs(cli): document command and output behavior (@pgagnidze)\n* 9101828c3d6e27677feb7334a1f97f05cc0c45a6: Merge pull request #69 from Owloops/feat/cli-consistency (@pgagnidze)\n\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/Owloops/updo/releases/505014992/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 1,
+    "rocket": 0,
+    "eyes": 0
+  },
   "mentions_count": 1
 }
